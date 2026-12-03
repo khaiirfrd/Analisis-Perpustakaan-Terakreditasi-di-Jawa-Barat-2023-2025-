@@ -16,6 +16,6 @@ Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Microsoft Ex
 - **Data Visualization:** Bar chart perbandingan peringkat daerah dan donut chart komposisi jenis perpustakaan.
 
 ## Repository Structure
-- `Analisis3.xlsx` — File utama berisi query Power Query, Pivot Table, dan Dashboard.
+- `Analysis3.xlsx` — File utama berisi query Power Query, Pivot Table, dan Dashboard.
 - `Analysis3.png` — Tampilan statis dashboard.
 - `dataset/` — Data mentah tahunan Perpustakaan Jawa Barat (2023–2025).
