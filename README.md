@@ -3,7 +3,7 @@
 Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Microsoft Excel** dan **Power Query** dari data jumlah perpustakaan terakreditasi di Jawa Barat tahun 2023–2025.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard-preview.png)
+![Dashboard Preview](Analysis3.png)
 
 ## Key Insights
 - **Ketimpangan Wilayah:** Terdapat ketimpangan jumlah perpustakaan terakreditasi antara Kabupaten Pangandaran dan Kota Bandung, yaitu 300 perpustakaan dengan rasio ketimpangan sebesar 17,67%.
@@ -17,5 +17,5 @@ Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Microsoft Ex
 
 ## Repository Structure
 - `Analisis3.xlsx` — File utama berisi query Power Query, Pivot Table, dan Dashboard.
-- `dashboard-preview.png` — Tampilan statis dashboard.
+- `Analysis3.png` — Tampilan statis dashboard.
 - `dataset/` — Data mentah tahunan Perpustakaan Jawa Barat (2023–2025).
