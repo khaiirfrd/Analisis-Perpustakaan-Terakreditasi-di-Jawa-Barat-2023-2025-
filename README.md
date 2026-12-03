@@ -6,7 +6,7 @@ Proyek analisis data dan pembuatan *dashboard* dengan menggunakan **Microsoft Ex
 ![Dashboard Preview](Analysis3.png)
 
 ## Key Insights
-- **Ketimpangan Wilayah:** Terdapat ketimpangan jumlah perpustakaan terakreditasi antara Kabupaten Pangandaran dan Kota Bandung, yaitu 300 perpustakaan dengan rasio ketimpangan sebesar 17,67%.
+- **Ketimpangan Wilayah:** Terdapat ketimpangan jumlah perpustakaan terakreditasi antara Kabupaten Pangandaran dan Kota Bandung, yaitu 300 perpustakaan dengan rasio ketimpangan sebesar 17,67.
 - **Dominasi Jenis Perpustakaan:** Perpustakaan sekolah mendominasi sebaran perpustakaan terkareditasi di Jawa Barat.
 - **Status Akreditasi:** Perpustakaan terakreditasi dengan predikat A hanya sebesar 11,3% dari total keseluruhan, sedangkan predikat C mendominasi sebaran.
 
